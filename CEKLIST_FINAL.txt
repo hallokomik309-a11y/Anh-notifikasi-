@@ -1,0 +1,19 @@
+CEKLIST FINAL
+[OK] Tidak ada dashboard admin website.
+[OK] Semua pengaturan admin dipindah ke APK.
+[OK] Server hanya API.
+[OK] Bisa tambah bank dari APK.
+[OK] Bisa edit/hapus bank/e-wallet/QRIS dari APK.
+[OK] Bisa biaya admin / non biaya admin.
+[OK] Bisa kode unik aktif / mati.
+[OK] Bisa client API 2/4 orang atau lebih.
+[OK] Client cuma dapat API key + endpoint.
+[OK] Regex manual tetap tersimpan.
+[OK] Auto regex hanya dibuat kalau belum ada regex cocok.
+[OK] Manual sukses/gagal.
+[OK] Resend callback.
+[OK] Hapus log APK lokal.
+[OK] Hapus log server.
+[OK] Hapus riwayat transaksi selesai/gagal/expired.
+[OK] GitHub Actions build APK tersedia.
+[OK] PHP syntax sudah dicek.
